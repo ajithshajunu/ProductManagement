@@ -1,0 +1,12 @@
+nav{
+    background-color: #1992c2;
+    padding: 15px;
+    border-radius: 10px;
+    gap: 20px;
+}
+a{
+    color: hwb(101 4% 80%);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}

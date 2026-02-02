@@ -1,0 +1,28 @@
+
+<div class="parent-com">
+    
+<table border="4" cellpadding="20" >
+
+
+    <thead>
+       
+        <tr class="frok-jk">
+            
+            <th>Product Name</th>
+            <th>Price</th>
+            
+        </tr>
+    </thead>
+    
+       <tr  *ngFor="let emp of products;">
+        
+            
+            <td>{{emp.productname}}</td>
+            <td>{{emp.price}}</td>
+            
+        </tr>
+       
+
+
+</table>
+</div>

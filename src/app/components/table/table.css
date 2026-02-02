@@ -1,0 +1,30 @@
+.parent-com{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+table{
+    width: 600px;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.9);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+tr:nth-child(odd){
+    background-color: #10b5df;
+}
+.frok-jk{
+    background-color: rgb(15, 215, 241);
+    
+}
+th{
+    padding: 10px;
+    font-size: 25px;
+    color: black;
+}
+table{
+    width: 800px;
+}
