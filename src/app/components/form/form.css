@@ -29,7 +29,7 @@
 button{
     width: 150px;
     padding: 10px;
-    background-color: #1992c2;
+    background-color: rgb(113, 218, 150);
     color:black;
     font-size: 16px;
     border: none;
@@ -42,5 +42,6 @@ input::placeholder{
 }
 h2{
     text-align: center;
-    color: #1992c2;
-    font-weight: bold;}
+    color: orangered;
+    font-weight: bold;
+}
